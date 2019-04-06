@@ -9,7 +9,7 @@ public class Smashtroidsv2ClientTarget : TargetRules
     public Smashtroidsv2ClientTarget(TargetInfo Target) : base(Target)
     {
         Type = TargetType.Client;
-        bUsesSteam = false;
+        bUsesSteam = true;
         bUseLoggingInShipping = true;
         ExtraModuleNames.Add("Smashtroidsv2");
     }

@@ -8,7 +8,7 @@ public class Smashtroidsv2Target : TargetRules
 	public Smashtroidsv2Target(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Game;
-
-		ExtraModuleNames.AddRange( new string[] { "Smashtroidsv2" } );
+        bUsesSteam = true;
+        ExtraModuleNames.AddRange( new string[] { "Smashtroidsv2" } );
 	}
 }
