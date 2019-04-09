@@ -7,8 +7,9 @@ public class Smashtroidsv2 : ModuleRules
 	public Smashtroidsv2(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
-     
-        PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "ABLECORE", "OnlineSubsystem", "OnlineSubsystemUtils" });
+
+        PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "UMG", "Slate", "SlateCore", "Sockets", "Networking", "MoviePlayer", "ABLECORE", "OnlineSubsystem", "OnlineSubsystemUtils" });
+        // PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "ABLECORE", "OnlineSubsystem", "OnlineSubsystemUtils" });
 
         PrivateDependencyModuleNames.AddRange(new string[] {  });
 
